@@ -39,3 +39,15 @@ Começar com qualquer um dos nossos *starters* é rápido e simples:
 git clone [https://github.com/BoilerplateHub/starter-laravel-moonshine-admin](https://github.com/BoilerplateHub/starter-laravel-moonshine-admin) seu-novo-projeto
 cd seu-novo-projeto
 # ... Siga as instruções do README específico.
+````
+
+## 🤝 Contribuições
+
+Gostaria de contribuir para o **BoilerplateDev**? Agradecemos a sua ajuda!
+
+Toda contribuição é bem-vinda, seja para reportar um bug, sugerir uma nova funcionalidade ou adicionar um novo *starter kit* à coleção.
+
+* Para enviar melhorias ou correções: Por favor, abra um **Pull Request** no repositório específico.
+* Para relatar problemas ou sugerir ideias: Abra uma **Issue** no repositório relacionado.
+
+Agradecemos o seu suporte!
